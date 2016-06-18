@@ -16,3 +16,16 @@ Add the following code snippet in the `head` section of your website
 ```
 
 Replace `<---ACCOUNT_ID GOES HERE--->` with your project id
+
+## Integrating PureMetrics to your Chrome Plugin
+The starting steps are same as above
+
+You'll also need to ensure that your extension has access to load the resource by relaxing the default content security policy. The policy definition in your `manifest.json` might look like:
+
+```json
+{
+  ...,
+  "content_security_policy": "script-src 'self' https://cdn.puremetrics.io; object-src 'self'",
+  ...
+}
+```
