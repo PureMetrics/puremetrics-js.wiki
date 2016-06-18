@@ -24,8 +24,10 @@ You'll also need to ensure that your extension has access to load the resource b
 
 ```json
 {
-  ...,
+
   "content_security_policy": "script-src 'self' https://cdn.puremetrics.io; object-src 'self'",
-  ...
+
 }
 ```
+
+### This is an alpha release for the PureMetrics Javascript SDK. APIs might change in future.
