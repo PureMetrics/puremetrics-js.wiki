@@ -30,4 +30,4 @@ You'll also need to ensure that your extension has access to load the resource b
 }
 ```
 
-### This is an alpha release for the PureMetrics Javascript SDK. APIs might change in future.
+_This is an alpha release for the PureMetrics Javascript SDK. APIs might change in future._
