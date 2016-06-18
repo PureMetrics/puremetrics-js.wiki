@@ -26,7 +26,8 @@ call
 ```javascript
 _pmq.push(['sessionStart', 'plugin']);
 ```
-This allows us to tag the source of the session
+This allows us to tag the source of the session.
+
 You'll also need to ensure that your extension has access to load the resource by relaxing the default content security policy. The policy definition in your `manifest.json` might look like:
 
 ```json
