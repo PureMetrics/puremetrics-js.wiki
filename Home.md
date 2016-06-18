@@ -4,7 +4,7 @@ Add the following code snippet in the `head` section of your website
 <script>
     var _pmq = _pmq || [];
     _pmq.push(['setAccount', '<---PROJECT_ID GOES HERE--->']);
-    _pmq.push(['sessionStart', 'plugin']);
+    _pmq.push(['sessionStart']);
     (function(d, t) {
     var g = d.createElement(t),
         s = d.getElementsByTagName(t)[0];
@@ -18,8 +18,15 @@ Add the following code snippet in the `head` section of your website
 Replace `<---ACCOUNT_ID GOES HERE--->` with your project id
 
 ## Integrating PureMetrics to your Chrome Plugin
-The starting steps are same as above
-
+The starting steps are same as above only instead of 
+```javascript
+_pmq.push(['sessionStart']);
+```
+call
+```javascript
+_pmq.push(['sessionStart', 'plugin']);
+```
+This allows us to tag the source of the session
 You'll also need to ensure that your extension has access to load the resource by relaxing the default content security policy. The policy definition in your `manifest.json` might look like:
 
 ```json
